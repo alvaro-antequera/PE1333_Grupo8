@@ -1,0 +1,19 @@
+\begin{table}[H]
+\caption{Matrices de confusión en la muestra de testeo}
+\label{tab:matriz_confusion_tp3}
+\begin{tabular}{lrrrr}
+\toprule
+ & VN & FP & FN & VP \\
+Modelo &  &  &  &  \\
+\midrule
+Logit & 2755 & 559 & 531 & 2023 \\
+KNN (K = 300) & 2518 & 796 & 445 & 2109 \\
+Logit LASSO & 2756 & 558 & 521 & 2033 \\
+Logit Ridge & 2756 & 558 & 529 & 2025 \\
+Árbol (CART) & 2738 & 576 & 553 & 2001 \\
+Bagging & 2802 & 512 & 512 & 2042 \\
+Random Forest & 2841 & 473 & 501 & 2053 \\
+AdaBoost & 2784 & 530 & 523 & 2031 \\
+\bottomrule
+\end{tabular}
+\end{table}

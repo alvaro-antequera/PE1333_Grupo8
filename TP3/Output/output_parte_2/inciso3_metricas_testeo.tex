@@ -1,0 +1,19 @@
+\begin{table}[H]
+\caption{Desempeño en la muestra de testeo}
+\label{tab:metricas_tp3}
+\begin{tabular}{lrrrrrr}
+\toprule
+ & Exactitud & Error & Sensibilidad & Especificidad & VPP & AROC \\
+Modelo &  &  &  &  &  &  \\
+\midrule
+Logit & 0,814 & 0,186 & 0,792 & 0,831 & 0,784 & 0,892 \\
+KNN (K = 300) & 0,789 & 0,211 & 0,826 & 0,760 & 0,726 & 0,872 \\
+Logit LASSO & 0,816 & 0,184 & 0,796 & 0,832 & 0,785 & 0,893 \\
+Logit Ridge & 0,815 & 0,185 & 0,793 & 0,832 & 0,784 & 0,892 \\
+Árbol (CART) & 0,808 & 0,192 & 0,783 & 0,826 & 0,776 & 0,884 \\
+Bagging & 0,825 & 0,175 & 0,800 & 0,846 & 0,800 & 0,900 \\
+Random Forest & 0,834 & 0,166 & 0,804 & 0,857 & 0,813 & 0,910 \\
+AdaBoost & 0,821 & 0,179 & 0,795 & 0,840 & 0,793 & 0,904 \\
+\bottomrule
+\end{tabular}
+\end{table}
